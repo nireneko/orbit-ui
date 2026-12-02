@@ -1,3 +1,4 @@
+import { ContentCollection } from './components/core/ContentCollection';
 import { DocumentDownloadCenter } from './components/core/DocumentDownloadCenter';
 import { Header } from './components/core/Header';
 import { HeroBanner } from './components/core/HeroBanner';
@@ -24,6 +25,7 @@ export const orbitComponentRenderers: Record<string, OrbitComponentRenderer<any>
     Link,
     Image,
     Youtube,
+    ContentCollection,
     DocumentDownloadCenter,
     InteractiveSlideshow,
     RestrictedVideoPlayer,

@@ -159,10 +159,17 @@ describe('@orbit/ui 15 Component Catalog SSR Rendering', () => {
                 },
             ],
         },
+        ContentCollection: {
+            heading: 'Latest articles',
+            content_type: 'article',
+            display_mode: 'card',
+            columns: 3,
+            per_page: 6,
+        },
     };
 
-    it('registers all 15 canonical HubComponentInterface names in orbitComponentRenderers', () => {
-        expect(ORBIT_COMPONENT_NAMES).toHaveLength(15);
+    it('registers all 16 canonical HubComponentInterface names in orbitComponentRenderers', () => {
+        expect(ORBIT_COMPONENT_NAMES).toHaveLength(16);
         for (const name of Object.keys(defaultPropsByComponent)) {
             expect(orbitComponentRenderers[name]).toBeTypeOf('function');
         }

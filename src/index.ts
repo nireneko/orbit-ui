@@ -1,4 +1,21 @@
 export {
+    CardItemRenderer,
+    CompactItemRenderer,
+    type OrbitCollectionItem,
+    type OrbitCollectionItemRendererProps,
+    type OrbitCollectionPagination,
+    type OrbitCollectionTaxonomyBadge,
+    type OrbitCollectionThumbnail,
+    type OrbitContentDisplayMode,
+    type OrbitResolvedCollection,
+    resolveCollectionItemRenderer,
+    TeaserItemRenderer,
+} from './components/collection/displayModes';
+export {
+    ContentCollection,
+    type ContentCollectionComponentProps,
+} from './components/core/ContentCollection';
+export {
     DocumentDownloadCenter,
     type DocumentDownloadCenterComponentProps,
     type DocumentDownloadItem,

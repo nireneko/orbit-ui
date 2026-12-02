@@ -6,10 +6,13 @@ import { renderCtaButton } from '../cta';
 import { renderInlineDamTrigger } from '../InlineDamTrigger';
 import { resolveDamAssetUrl } from '../dam';
 
-// Runtime exports of src/index.ts in v0.3.0. The type-only exports are checked by `npm run build`.
-const V0_3_0_RUNTIME_EXPORTS = [
+// Runtime exports of src/index.ts in v0.5.0. The type-only exports are checked by `npm run build`.
+const V0_5_0_RUNTIME_EXPORTS = [
+    'CardItemRenderer',
     'CheckInScanner',
     'ClinicalStudyCardGrid',
+    'CompactItemRenderer',
+    'ContentCollection',
     'DocumentDownloadCenter',
     'FallbackComponent',
     'Header',
@@ -24,6 +27,7 @@ const V0_3_0_RUNTIME_EXPORTS = [
     'RestrictedVideoPlayer',
     'ScheduleTimeline',
     'SectionWrapper',
+    'TeaserItemRenderer',
     'Text',
     'ThemeShell',
     'UserFavoriteTracker',
@@ -31,13 +35,14 @@ const V0_3_0_RUNTIME_EXPORTS = [
     'orbitComponentRenderers',
     'renderCtaButton',
     'renderInlineDamTrigger',
+    'resolveCollectionItemRenderer',
     'resolveDamAssetUrl',
     'resolveOrbitComponentRenderer',
 ];
 
 describe('public API', () => {
-    it('exports the same runtime names as v0.3.0', () => {
-        expect(Object.keys(publicApi).sort()).toEqual([...V0_3_0_RUNTIME_EXPORTS].sort());
+    it('exports the expected v0.5.0 runtime names', () => {
+        expect(Object.keys(publicApi).sort()).toEqual([...V0_5_0_RUNTIME_EXPORTS].sort());
     });
 
     it('re-exports the shared helpers from src/internal', () => {
