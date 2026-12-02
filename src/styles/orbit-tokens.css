@@ -17,6 +17,7 @@
 @import './components/link.css';
 @import './components/image.css';
 @import './components/youtube.css';
+@import './components/content-collection.css';
 @import './components/document-download-center.css';
 @import './components/interactive-slideshow.css';
 @import './components/restricted-video-player.css';
