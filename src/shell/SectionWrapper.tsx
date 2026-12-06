@@ -84,7 +84,11 @@ export function SectionWrapper({
         inlineStyle.overflow = 'hidden';
     }
 
-    const wrapperClasses = ['orbit-section', className].filter(Boolean).join(' ');
+    const customClasses =
+        typeof style?.customClasses === 'string' && style.customClasses.trim() !== ''
+            ? style.customClasses.trim()
+            : undefined;
+    const wrapperClasses = ['orbit-section', customClasses, className].filter(Boolean).join(' ');
 
     return (
         <section

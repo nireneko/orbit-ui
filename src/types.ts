@@ -30,6 +30,7 @@ export interface OrbitSectionStyle {
         radius?: string;
     };
     maxWidth?: string;
+    customClasses?: string;
     [key: string]: unknown;
 }
 

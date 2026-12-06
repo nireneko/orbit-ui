@@ -26,6 +26,7 @@ const TOKEN_SHEETS = ['orbit-tokens.css', 'themes.css'];
 const THEMES = ['clean', 'editorial', 'clinical', 'bold'];
 
 const IMPORT_PATTERN = /@import\s+(?:url\(\s*)?['"]([^'"]+)['"]\s*\)?[^;]*;/g;
+const LAYER_STATEMENT_PATTERN = /@layer\s+[^;{]+;/g;
 
 interface Declaration {
     file: string;
@@ -111,7 +112,10 @@ function parseDeclarations(css: string, file: string, context = ''): Declaration
 }
 
 function declarationsOf(file: string): Declaration[] {
-    return parseDeclarations(readSource(file).replace(IMPORT_PATTERN, ''), file);
+    return parseDeclarations(
+        readSource(file).replace(IMPORT_PATTERN, '').replace(LAYER_STATEMENT_PATTERN, ''),
+        file,
+    );
 }
 
 /** Every stylesheet reachable from `entry`, imports first, as a consumer resolves them. */

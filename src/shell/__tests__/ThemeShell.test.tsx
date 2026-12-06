@@ -18,6 +18,7 @@ describe('@orbit/ui ThemeShell & SectionWrapper SSR', () => {
 
             expect(html).toContain(`data-orbit-theme="${theme.toLowerCase()}"`);
             expect(html).toContain('data-orbit-preset="slate"');
+            expect(html).toContain('orbit-site-root');
             expect(html).toContain('Orbit Content');
         }
     });
@@ -195,5 +196,13 @@ describe('@orbit/ui SectionWrapper style contract (v0.3.0, TASK-15.31 T1.3-T1.4)
 
         expect(html).toContain('style="border-width:1px;border-style:solid;border-color:#00ff00"');
         expect(html).not.toContain('data-orbit-align');
+    });
+
+    it('appends style.customClasses to SectionWrapper className', () => {
+        const html = renderSection({
+            customClasses: ' promo-banner hero_alt ',
+        });
+
+        expect(html).toContain('class="orbit-section promo-banner hero_alt"');
     });
 });

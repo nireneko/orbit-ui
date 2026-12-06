@@ -59,6 +59,7 @@ export function ThemeShell({
             : undefined;
 
     const shellClasses = [
+        'orbit-site-root',
         'orbit-theme-shell',
         `orbit-theme-shell--${normalizedTheme}`,
         className,

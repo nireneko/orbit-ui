@@ -6,33 +6,38 @@
  * each catalog component owns components/<name>.css. Token contract and port
  * rules: docs/design-port.md.
  */
-@import './shell.css';
-@import './themes.css';
-@import './components/cta.css';
-@import './components/inline-dam-trigger.css';
-@import './components/header.css';
-@import './components/hero-banner.css';
-@import './components/image-and-text.css';
-@import './components/text.css';
-@import './components/link.css';
-@import './components/image.css';
-@import './components/youtube.css';
-@import './components/content-collection.css';
-@import './components/document-download-center.css';
-@import './components/interactive-slideshow.css';
-@import './components/restricted-video-player.css';
-@import './components/clinical-study-card-grid.css';
-@import './components/medical-inquiry-form.css';
-@import './components/user-favorite-tracker.css';
-@import './components/check-in-scanner.css';
-@import './components/schedule-timeline.css';
-@import './components/fallback.css';
+@layer orbit-base, orbit-theme, orbit-components, orbit-site-custom;
+
+@import './shell.css' layer(orbit-base);
+@import './themes.css' layer(orbit-theme);
+@import './components/cta.css' layer(orbit-components);
+@import './components/inline-dam-trigger.css' layer(orbit-components);
+@import './components/header.css' layer(orbit-components);
+@import './components/hero-banner.css' layer(orbit-components);
+@import './components/image-and-text.css' layer(orbit-components);
+@import './components/text.css' layer(orbit-components);
+@import './components/link.css' layer(orbit-components);
+@import './components/image.css' layer(orbit-components);
+@import './components/youtube.css' layer(orbit-components);
+@import './components/content-collection.css' layer(orbit-components);
+@import './components/document-download-center.css' layer(orbit-components);
+@import './components/interactive-slideshow.css' layer(orbit-components);
+@import './components/restricted-video-player.css' layer(orbit-components);
+@import './components/clinical-study-card-grid.css' layer(orbit-components);
+@import './components/medical-inquiry-form.css' layer(orbit-components);
+@import './components/user-favorite-tracker.css' layer(orbit-components);
+@import './components/check-in-scanner.css' layer(orbit-components);
+@import './components/schedule-timeline.css' layer(orbit-components);
+@import './components/fallback.css' layer(orbit-components);
 
 :root {
     --orbit-color-background: #ffffff;
     --orbit-color-surface: #f7f7f8;
     --orbit-color-text: #111827;
+    --orbit-color-text-muted: #4b5563;
     --orbit-color-accent: #111827;
+    --orbit-color-primary: #111827;
+    --orbit-color-secondary: #006a61;
     --orbit-color-border: #e5e7eb;
     --orbit-font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
     --orbit-font-heading: 'Inter', ui-sans-serif, system-ui, sans-serif;
